@@ -129,5 +129,8 @@
       }
     }
   },
-  "defaultProject": "TimeExpired"
+  "defaultProject": "TimeExpired",
+  "cli": {
+    "analytics": "6d38144e-d4d9-4ef4-8f5f-230af400259c"
+  }
 }
